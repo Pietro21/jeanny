@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>redacaojeanny</title>
+  <title>Curso de Redação ENEM 2027 | Profa. Jeanny Saraiva</title>
   <style>
     :root {
       --azul-marinho: #0b2545;
@@ -15,12 +15,17 @@
       --texto: #1e293b;
       --texto-claro: #f8fafc;
       --borda: #e2e8f0;
+      --whatsapp: #25d366;
     }
 
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
     }
 
     body {
@@ -57,6 +62,9 @@
       color: var(--texto-claro);
       padding: 16px 0;
       border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      position: sticky;
+      top: 0;
+      z-index: 20;
     }
 
     .header-inner {
@@ -154,7 +162,7 @@
       border-radius: 8px;
     }
 
-    /* Secções gerais */
+    /* Seções gerais */
     section {
       padding: 64px 0;
     }
@@ -410,6 +418,23 @@
       gap: 12px;
     }
 
+    /* Botão flutuante WhatsApp */
+    .whatsapp-flutuante {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 30;
+      background-color: var(--whatsapp);
+      color: #ffffff;
+      font-weight: 800;
+      padding: 12px 18px;
+      border-radius: 999px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
     @media (max-width: 820px) {
       .experiencia-grid {
         grid-template-columns: 1fr;
@@ -426,9 +451,10 @@
   <header>
     <div class="container header-inner">
       <div class="marca">
-        <div class="marca-nome">redacaojeanny</div>
+        <div class="marca-nome">Jeanny <span>SARAIVA</span></div>
+        <div class="marca-sub">LINGUAGENS E REDAÇÃO</div>
       </div>
-      <a href="https://wa.me/5591981906623?text=Ol%C3%A1%2C%20Profa.%20Jeanny!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20as%20matr%C3%ADculas%20do%20Curso%20de%20Reda%C3%A7%C3%A3o%20ENEM%202027." class="btn-amarelo">Falar com a equipe</a>
+      <a href="#cta-final" class="btn-amarelo">Falar com a equipe</a>
     </div>
   </header>
 
@@ -441,7 +467,7 @@
         <p>
           Aprenda com uma <strong>ex-corretora oficial das redações do ENEM</strong> com mais de 20 anos de experiência formando alunos com segurança, consciência e qualidade na escrita.
         </p>
-        <a href="https://wa.me/5591981906623?text=Ol%C3%A1%2C%20Profa.%20Jeanny!%20Quero%20garantir%20minha%20vaga%20na%20Turma%20de%20Reda%C3%A7%C3%A3o%20ENEM%202027." class="btn-amarelo">Quero garantir minha vaga no ENEM 2027 →</a>
+        <a href="#cta-final" class="btn-amarelo">Quero garantir minha vaga no ENEM 2027 →</a>
 
         <div class="hero-badges">
           <span>✓ Ex-corretora oficial do ENEM</span>
@@ -604,7 +630,7 @@
               Mais de 20 anos de experiência formando alunos com <strong>segurança, consciência e qualidade na escrita</strong>.
             </p>
 
-            <a href="https://wa.me/5591981906623?text=Ol%C3%A1%2C%20Profa.%20Jeanny!%20Gostaria%20de%20conhecer%20os%20hor%C3%A1rios%20e%20planos%20do%20Curso%20ENEM%202027." class="btn-amarelo">Quero estudar com a Profa. Jeanny →</a>
+            <a href="#cta-final" class="btn-amarelo">Quero estudar com a Profa. Jeanny →</a>
           </div>
         </div>
       </div>
@@ -671,31 +697,32 @@
 
           <details>
             <summary>Como faço para saber os horários e valores das turmas 2027? +</summary>
-            <p>Basta clicar em qualquer botão desta página para falar diretamente com nossa equipe no WhatsApp <strong>(91) 9 8190-6623</strong> e receber a grade completa de horários.</p>
+            <p>Basta clicar em qualquer botão desta página para falar diretamente com nossa equipe no WhatsApp e receber a grade completa de horários.</p>
           </details>
         </div>
       </div>
     </section>
 
     <!-- Chamada final -->
-    <section class="cta-final">
+    <section id="cta-final" class="cta-final">
       <h2>Garanta sua vaga antes que as turmas fechem.</h2>
       <p>
         Para preservar a qualidade das correções individuais e o atendimento próximo da Professora Jeanny, o número de vagas por turma é estritamente limitado.
       </p>
-      <a href="https://wa.me/5591981906623?text=Ol%C3%A1!%20Vim%20pela%20p%C3%A1gina%20do%20Curso%20ENEM%202027%20e%20quero%20reservar%20minha%20vaga." class="btn-amarelo">Falar no WhatsApp e reservar minha vaga</a>
+      <a href="#contato" class="btn-amarelo">Falar no WhatsApp e reservar minha vaga</a>
     </section>
   </main>
 
-  <footer>
+  <footer id="contato">
     <div class="container footer-inner">
       <div>© 2027 Professora Jeanny Saraiva — Todos os direitos reservados.</div>
       <div>
-        WhatsApp: <a href="https://wa.me/5591981906623">(91) 9 8190-6623</a> |
-        Instagram: <a href="https://www.instagram.com/redacao.com_jeannysaraiva/">@redacao.com_jeannysaraiva</a>
+        WhatsApp: (91) 9 8190-6623 | Instagram: @redacao.com_jeannysaraiva
       </div>
     </div>
   </footer>
+
+  <a href="#cta-final" class="whatsapp-flutuante">WhatsApp</a>
 
 </body>
 </html>
