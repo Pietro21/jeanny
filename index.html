@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curso de Redação ENEM 2027 | Profa. Jeanny Saraiva</title>
+  <style>
+    :root {
+      --azul-marinho: #0b2545;
+      --azul-escuro: #071930;
+      --amarelo: #facc15;
+      --amarelo-hover: #eab308;
+      --creme: #fef9c3;
+      --roxo: #7e22ce;
+      --texto: #1e293b;
+      --texto-claro: #f8fafc;
+      --borda: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--texto);
+      background-color: #ffffff;
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Barra superior */
+    .top-bar {
+      background-color: var(--azul-escuro);
+      color: var(--amarelo);
+      text-align: center;
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 8px 16px;
+      letter-spacing: 0.03em;
+    }
+
+    header {
+      background-color: var(--azul-marinho);
+      color: var(--texto-claro);
+      padding: 16px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .marca {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .marca-nome {
+      font-size: 1.25rem;
+      font-weight: 800;
+    }
+
+    .marca-nome span {
+      color: var(--amarelo);
+    }
+
+    .marca-sub {
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      color: #cbd5e1;
+      text-transform: uppercase;
+    }
+
+    .btn-amarelo {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background-color: var(--amarelo);
+      color: var(--azul-escuro);
+      font-weight: 800;
+      padding: 12px 22px;
+      border-radius: 10px;
+      transition: background-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .btn-amarelo:hover {
+      background-color: var(--amarelo-hover);
+      transform: translateY(-1px);
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, var(--azul-marinho) 0%, var(--azul-escuro) 100%);
+      color: var(--texto-claro);
+      padding: 64px 0 56px;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      background-color: rgba(250, 204, 21, 0.15);
+      color: var(--amarelo);
+      font-weight: 700;
+      font-size: 0.8rem;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+      letter-spacing: 0.05em;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.18;
+      max-width: 820px;
+      margin-bottom: 18px;
+    }
+
+    .hero p {
+      max-width: 720px;
+      color: #e2e8f0;
+      font-size: 1.05rem;
+      margin-bottom: 28px;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+      font-size: 0.9rem;
+      color: #f1f5f9;
+    }
+
+    .hero-badges span {
+      background-color: rgba(255, 255, 255, 0.07);
+      padding: 8px 14px;
+      border-radius: 8px;
+    }
+
+    /* Secções gerais */
+    section {
+      padding: 64px 0;
+    }
+
+    .secao-tag {
+      font-size: 0.8rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--roxo);
+      margin-bottom: 8px;
+    }
+
+    .secao-titulo {
+      font-size: clamp(1.6rem, 3vw, 2.25rem);
+      color: var(--azul-marinho);
+      line-height: 1.25;
+      margin-bottom: 14px;
+    }
+
+    .secao-sub {
+      color: #475569;
+      max-width: 720px;
+      margin-bottom: 36px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      border: 1px solid var(--borda);
+      border-radius: 14px;
+      padding: 24px;
+      background-color: #ffffff;
+    }
+
+    .card-erro-icone {
+      color: #dc2626;
+      font-weight: 800;
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+    }
+
+    .card h2 {
+      font-size: 1.15rem;
+      color: var(--azul-marinho);
+      margin-bottom: 8px;
+    }
+
+    .pilar-num {
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--roxo);
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    /* Público-alvo */
+    .bg-suave {
+      background-color: #f8fafc;
+    }
+
+    .lista-check {
+      list-style: none;
+      display: grid;
+      gap: 14px;
+      max-width: 820px;
+    }
+
+    .lista-check li {
+      background-color: #ffffff;
+      border: 1px solid var(--borda);
+      border-left: 4px solid var(--amarelo);
+      padding: 16px 20px;
+      border-radius: 10px;
+    }
+
+    /* Experiência que transforma */
+    .experiencia-grid {
+      display: grid;
+      grid-template-columns: minmax(280px, 360px) 1fr;
+      gap: 32px;
+      align-items: start;
+      margin-top: 28px;
+    }
+
+    .coluna-esquerda {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .foto-professora-box {
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 2px solid var(--amarelo);
+      background-color: var(--azul-marinho);
+      box-shadow: 0 10px 25px rgba(11, 37, 69, 0.15);
+    }
+
+    .foto-professora-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 50% 15%;
+      display: block;
+    }
+
+    .destaque-azul {
+      background-color: var(--azul-marinho);
+      color: var(--texto-claro);
+      border-radius: 14px;
+      padding: 18px 20px;
+      border-left: 5px solid var(--amarelo);
+      font-size: 0.95rem;
+    }
+
+    .coluna-direita-titulo {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--azul-marinho);
+      margin-bottom: 16px;
+    }
+
+    .qualificacoes-lista {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .qualificacao-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background-color: var(--creme);
+      border: 1px solid #fde047;
+      border-radius: 12px;
+      padding: 14px 18px;
+      font-size: 0.96rem;
+    }
+
+    .icone-badge {
+      flex-shrink: 0;
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      background-color: var(--roxo);
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.95rem;
+    }
+
+    /* Resultados */
+    .resultados-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 20px;
+    }
+
+    .nota-card {
+      background-color: var(--azul-marinho);
+      color: #ffffff;
+      border-radius: 14px;
+      padding: 24px;
+      text-align: center;
+    }
+
+    .nota-valor {
+      font-size: 2.2rem;
+      font-weight: 900;
+      color: var(--amarelo);
+      line-height: 1.1;
+    }
+
+    .nota-unidade {
+      font-size: 0.9rem;
+      color: #cbd5e1;
+      margin-bottom: 10px;
+    }
+
+    /* FAQ */
+    .faq-lista {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-width: 860px;
+    }
+
+    details {
+      border: 1px solid var(--borda);
+      border-radius: 12px;
+      padding: 16px 20px;
+      background-color: #ffffff;
+    }
+
+    summary {
+      font-weight: 700;
+      color: var(--azul-marinho);
+      cursor: pointer;
+      list-style: none;
+    }
+
+    details p {
+      margin-top: 10px;
+      color: #475569;
+    }
+
+    /* CTA Final & Rodapé */
+    .cta-final {
+      background-color: var(--azul-marinho);
+      color: #ffffff;
+      text-align: center;
+      padding: 64px 20px;
+    }
+
+    .cta-final h2 {
+      font-size: clamp(1.6rem, 3vw, 2.3rem);
+      margin-bottom: 14px;
+    }
+
+    .cta-final p {
+      max-width: 640px;
+      margin: 0 auto 26px;
+      color: #e2e8f0;
+    }
+
+    footer {
+      background-color: var(--azul-escuro);
+      color: #cbd5e1;
+      padding: 28px 0;
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    @media (max-width: 820px) {
+      .experiencia-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-bar">
+    MATRÍCULAS ABERTAS — TURMAS REDUZIDAS ENEM 2027 (PRESENCIAL E ONLINE)
+  </div>
+
+  <header>
+    <div class="container header-inner">
+      <div class="marca">
+        <div class="marca-nome">Jeanny <span>SARAIVA</span></div>
+        <div class="marca-sub">LINGUAGENS E REDAÇÃO</div>
+      </div>
+      <a href="https://wa.me/5591981906623?text=Ol%C3%A1%2C%20Profa.%20Jeanny!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20as%20matr%C3%ADculas%20do%20Curso%20de%20Reda%C3%A7%C3%A3o%20ENEM%202027." class="btn-amarelo">Falar com a equipe</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <span class="hero-tag">CURSO DE REDAÇÃO ENEM 2027</span>
+        <h1>Conquiste os +900 pontos na Redação sem depender de "modelos prontos" ou adivinhação de tema.</h1>
+        <p>
+          Aprenda com uma <strong>ex-corretora oficial das redações do ENEM</strong> com mais de 20 anos de experiência formando alunos com segurança, consciência e qualidade na escrita.
+        </p>
+        <a href="https://wa.me/5591981906623?text=Ol%C3%A1%2C%20Profa.%20Jeanny!%20Quero%20garantir%20minha%20vaga%20na%20Turma%20de%20Reda%C3%A7%C3%A3o%20ENEM%202027." class="btn-amarelo">Quero garantir minha vaga no ENEM 2027 →</a>
+
+        <div class="hero-badges">
+          <span>✓ Ex-corretora oficial do ENEM</span>
+          <span>🏆 Professora de aluno Nota 1000 (12 aprovações em Medicina)</span>
+          <span>📚 +20 anos na educação</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Por que a nota estagna -->
+    <section>
+      <div class="container">
+        <div class="secao-tag">POR QUE A NOTA ESTAGNA?</div>
+        <h2 class="secao-titulo">O corretor do ENEM já cansou de redações feitas no "piloto automático".</h2>
+        <p class="secao-sub">
+          Quem já esteve do outro lado da banca avaliadora sabe exatamente o que faz um texto perder pontos preciosos. Veja os 3 erros que travam sua nota:
+        </p>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-erro-icone">✕</div>
+            <h2>Repertório Improdutivo</h2>
+            <p>Citar filósofos, séries ou leis de forma solta, sem articulá-los produtivamente com a tese e a discussão do parágrafo.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-erro-icone">✕</div>
+            <h2>Argumentação Superficial</h2>
+            <p>Apenas constatar que o problema existe sem comprovar suas causas profundas e consequências sociais com autoria.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-erro-icone">✕</div>
+            <h2>Intervenção Genérica</h2>
+            <p>Distribuir os 5 elementos obrigatórios de forma mecânica, sem otimizar e detalhar o elemento central: <em>a ação</em>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Metodologia Exclusiva -->
+    <section class="bg-suave">
+      <div class="container">
+        <div class="secao-tag">METODOLOGIA EXCLUSIVA</div>
+        <h2 class="secao-titulo">Um passo a passo desenhado para você dominar qualquer tema.</h2>
+        <p class="secao-sub">
+          Você não precisa adivinhar o tema da prova. Precisa de técnica, repertório e treino direcionado com quem conhece os bastidores da correção.
+        </p>
+
+        <div class="grid-4">
+          <article class="card">
+            <span class="pilar-num">PILAR 01</span>
+            <h2>Engenharia do Texto</h2>
+            <p>Aprenda a construir introduções magnéticas, desenvolvimentos com progressão lógica e conclusões fechadas dentro das 5 competências.</p>
+          </article>
+
+          <article class="card">
+            <span class="pilar-num">PILAR 02</span>
+            <h2>Repertório Estratégico</h2>
+            <p>Monte seu próprio banco de citações, dados e referências constitucionais sabendo exatamente como e onde aplicá-los com pertinência.</p>
+          </article>
+
+          <article class="card">
+            <span class="pilar-num">PILAR 03</span>
+            <h2>Critério de Banca Oficial</h2>
+            <p>Receba correções detalhadas linha por linha seguindo o rigor técnico de quem já avaliou redações oficialmente no ENEM.</p>
+          </article>
+
+          <article class="card">
+            <span class="pilar-num">PILAR 04</span>
+            <h2>Acompanhamento Próximo</h2>
+            <p>Turmas reduzidas e condução séria para garantir que a Professora Jeanny acompanhe sua evolução de perto até o dia da prova.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Público-alvo -->
+    <section>
+      <div class="container">
+        <div class="secao-tag">PÚBLICO-ALVO</div>
+        <h2 class="secao-titulo">Para quem é o Curso ENEM 2027?</h2>
+        <p class="secao-sub">Uma preparação pensada para quem leva a aprovação a sério.</p>
+
+        <ul class="lista-check">
+          <li><strong>✓ Alunos do 3º ano e treineiros</strong> que querem sair na frente na área que mais eleva a média geral no SISU e ProUni.</li>
+          <li><strong>✓ Vestibulandos de cursos de alta concorrência (como Medicina)</strong> que precisam assegurar 920, 960 ou 1000 pontos na redação.</li>
+          <li><strong>✓ Estudantes que travam diante da folha em branco</strong> e precisam de um roteiro seguro para estruturar o texto em menos de 1 hora.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Experiência que transforma -->
+    <section id="experiencia" class="bg-suave">
+      <div class="container">
+        <div class="secao-tag">EXPERIÊNCIA QUE TRANSFORMA</div>
+        <h2 class="secao-titulo">Quem vai conduzir a sua preparação</h2>
+
+        <div class="experiencia-grid">
+          <div class="coluna-esquerda">
+            <div class="foto-professora-box">
+              <img
+                src="jeanny-saraiva.jpg"
+                alt="Professora Jeanny Saraiva — Linguagens e Redação"
+                class="foto-professora-img"
+              />
+            </div>
+
+            <div class="destaque-azul">
+              📖 <strong>Seriedade</strong> na condução de adolescentes no âmbito educacional.
+            </div>
+          </div>
+
+          <div>
+            <div class="coluna-direita-titulo">Professora Jeanny Saraiva — Linguagens e Redação</div>
+
+            <div class="qualificacoes-lista">
+              <div class="qualificacao-item">
+                <span class="icone-badge">📅</span>
+                <span>Mais de <strong>20 anos na educação</strong>.</span>
+              </div>
+
+              <div class="qualificacao-item">
+                <span class="icone-badge">🏫</span>
+                <span><strong>Colégio Ideal</strong> — professora de Linguagens há mais de 20 anos, cargo que ocupa até hoje. Já atuou como coordenadora de Linguagens.</span>
+              </div>
+
+              <div class="qualificacao-item">
+                <span class="icone-badge">🎓</span>
+                <span><strong>Colégio Equipe</strong> — professora de Redação e Língua Portuguesa; atual coordenadora geral de Linguagens.</span>
+              </div>
+
+              <div class="qualificacao-item">
+                <span class="icone-badge">🏛️</span>
+                <span><strong>Colégio Santa Catarina</strong> — atuou como professora de Linguagens.</span>
+              </div>
+
+              <div class="qualificacao-item">
+                <span class="icone-badge">💼</span>
+                <span>Mais de <strong>15 anos no serviço público</strong>.</span>
+              </div>
+
+              <div class="qualificacao-item">
+                <span class="icone-badge">✓</span>
+                <span><strong>Ex-corretora oficial</strong> das redações do ENEM.</span>
+              </div>
+
+              <div class="qualificacao-item">
+                <span class="icone-badge">📜</span>
+                <span>Títulos de especialização pela <strong>Universidade de Brasília (UnB)</strong>.</span>
+              </div>
+
+              <div class="qualificacao-item">
+                <span class="icone-badge">🏆</span>
+                <span><strong>Nota 1000</strong> — professora de um aluno que obteve nota <strong>1.000 na redação do ENEM</strong> e foi aprovado em <strong>12 faculdades de Medicina</strong>.</span>
+              </div>
+            </div>
+
+            <p style="margin-bottom: 20px;">
+              Mais de 20 anos de experiência formando alunos com <strong>segurança, consciência e qualidade na escrita</strong>.
+            </p>
+
+            <a href="https://wa.me/5591981906623?text=Ol%C3%A1%2C%20Profa.%20Jeanny!%20Gostaria%20de%20conhecer%20os%20hor%C3%A1rios%20e%20planos%20do%20Curso%20ENEM%202027." class="btn-amarelo">Quero estudar com a Profa. Jeanny →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resultados reais -->
+    <section>
+      <div class="container">
+        <div class="secao-tag">RESULTADOS REAIS</div>
+        <h2 class="secao-titulo">Notas de quem confiou na experiência 🏆</h2>
+        <p class="secao-sub">
+          A evolução constante semana após semana se reflete diretamente no espelho oficial do INEP.
+        </p>
+
+        <div class="resultados-grid">
+          <div class="nota-card">
+            <div class="nota-valor">1000</div>
+            <div class="nota-unidade">pts</div>
+            <p>Nota máxima no ENEM e 12 aprovações em Medicina</p>
+          </div>
+
+          <div class="nota-card">
+            <div class="nota-valor">980</div>
+            <div class="nota-unidade">pts</div>
+            <p>Aprovação em Medicina</p>
+          </div>
+
+          <div class="nota-card">
+            <div class="nota-valor">960</div>
+            <div class="nota-unidade">pts</div>
+            <p>Aprovação em Direito</p>
+          </div>
+
+          <div class="nota-card">
+            <div class="nota-valor">940</div>
+            <div class="nota-unidade">pts</div>
+            <p>Evolução de +220 pontos no ano</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="bg-suave">
+      <div class="container">
+        <div class="secao-tag">DÚVIDAS COMUNS</div>
+        <h2 class="secao-titulo">Perguntas Frequentes</h2>
+
+        <div class="faq-lista">
+          <details>
+            <summary>As aulas são presenciais ou online? +</summary>
+            <p>Oferecemos turmas nas modalidades presencial e online, mantendo exatamente o mesmo padrão de exigência, material exclusivo, temas inéditos e correção individualizada.</p>
+          </details>
+
+          <details>
+            <summary>Tenho muita dificuldade para começar a escrever. O curso serve para mim? +</summary>
+            <p>Com certeza! Com mais de 20 anos de experiência em sala de aula, a Professora Jeanny conduz o aluno desde a estrutura base de cada parágrafo até o nível máximo cobrado pela banca do ENEM.</p>
+          </details>
+
+          <details>
+            <summary>Como funciona o envio e a correção das redações? +</summary>
+            <p>Toda semana você produz textos sobre eixos temáticos estratégicos e recebe sua redação corrigida dentro dos critérios oficiais das 5 competências, com orientações práticas do que ajustar.</p>
+          </details>
+
+          <details>
+            <summary>Como faço para saber os horários e valores das turmas 2027? +</summary>
+            <p>Basta clicar em qualquer botão desta página para falar diretamente com nossa equipe no WhatsApp <strong>(91) 9 8190-6623</strong> e receber a grade completa de horários.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chamada final -->
+    <section class="cta-final">
+      <h2>Garanta sua vaga antes que as turmas fechem.</h2>
+      <p>
+        Para preservar a qualidade das correções individuais e o atendimento próximo da Professora Jeanny, o número de vagas por turma é estritamente limitado.
+      </p>
+      <a href="https://wa.me/5591981906623?text=Ol%C3%A1!%20Vim%20pela%20p%C3%A1gina%20do%20Curso%20ENEM%202027%20e%20quero%20reservar%20minha%20vaga." class="btn-amarelo">Falar no WhatsApp e reservar minha vaga</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2027 Professora Jeanny Saraiva — Todos os direitos reservados.</div>
+      <div>
+        WhatsApp: <a href="https://wa.me/5591981906623">(91) 9 8190-6623</a> |
+        Instagram: <a href="https://www.instagram.com/redacao.com_jeannysaraiva/">@redacao.com_jeannysaraiva</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
